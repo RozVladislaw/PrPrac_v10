@@ -1,0 +1,26 @@
+# Виртуальное окружение
+venv/
+
+# Веса моделей (слишком большие для GitHub)
+*.pth
+
+# Полный датасет
+SKU110K_fixed/
+
+# Полные выборки (нужны только _sub)
+SKU110K_yolo_v2/images/train/
+SKU110K_yolo_v2/images/val/
+SKU110K_yolo_v2/images/test/
+SKU110K_yolo_v2/labels/train/
+SKU110K_yolo_v2/labels/val/
+SKU110K_yolo_v2/labels/test/
+
+# Сгенерированные JSON
+gt_json/
+
+# Временные файлы
+history_v2.json
+sku110k.zip
+__pycache__/
+*.pyc
+.DS_Store
